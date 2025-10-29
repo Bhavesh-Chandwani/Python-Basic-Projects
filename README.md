@@ -1,5 +1,5 @@
 # Python-Basic-Projects
-I have created some basic project to showcase my learning and understanding and concepts of Python. These are the following projects.
+I have created some basic projects to showcase my learning and understanding of Python Concepts. These are the following projects.
 
 ## 1. Calculator 🧮
 A command-line calculator that supports addition, subtraction, multiplication, division, floor division, modulus, and exponentiation. It handles input validation and division by zero gracefully. Users can perform multiple calculations in one session and exit whenever they want.
